@@ -1,0 +1,122 @@
+.progress-page {
+    padding-top: var(--space-md);
+    padding-bottom: var(--space-lg);
+}
+
+.progress-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-sm);
+    margin-bottom: var(--space-lg);
+}
+
+.progress-stat-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: var(--space-md);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    transition: all var(--transition);
+    box-shadow: var(--shadow-sm);
+}
+
+.progress-stat-card:hover {
+    background: var(--bg-card-hover);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+}
+
+.progress-stat-value {
+    font-size: var(--font-xl);
+    font-weight: 800;
+}
+
+.progress-stat-label {
+    font-size: var(--font-xs);
+    color: var(--text-muted);
+}
+
+/* Charts */
+.chart-section {
+    margin-bottom: var(--space-lg);
+}
+
+.chart-title {
+    font-size: var(--font-md);
+    font-weight: 700;
+    margin-bottom: var(--space-md);
+}
+
+.chart-unit {
+    font-weight: 400;
+    color: var(--text-muted);
+    font-size: var(--font-sm);
+}
+
+.chart-container {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    height: 220px;
+    box-shadow: var(--shadow-sm);
+}
+
+.chart-doughnut {
+    height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* History */
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.history-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 10px var(--space-md);
+    transition: background var(--transition);
+    box-shadow: var(--shadow-sm);
+}
+
+.history-item:hover {
+    background: var(--bg-card-hover);
+}
+
+.history-date {
+    font-size: var(--font-xs);
+    color: var(--text-muted);
+    min-width: 48px;
+    font-weight: 500;
+}
+
+.history-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.history-name {
+    font-size: var(--font-sm);
+    font-weight: 600;
+}
+
+.history-meta {
+    font-size: var(--font-xs);
+    color: var(--text-muted);
+}
+
+.history-rating {
+    font-size: 10px;
+}
