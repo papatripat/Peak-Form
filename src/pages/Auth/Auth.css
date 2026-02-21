@@ -78,11 +78,16 @@
 
 .auth-logo-img {
     width: 120px;
-    height: auto;
+    height: 120px;
     margin: 0 auto var(--space-md);
     display: block;
-    object-fit: contain;
-    border-radius: var(--radius-md);
+    object-fit: cover;
+    border-radius: 50%;
+    mix-blend-mode: multiply;
+}
+
+[data-theme="dark"] .auth-logo-img {
+    mix-blend-mode: screen;
 }
 
 .auth-title {
